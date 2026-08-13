@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.png
+*.jpg
+*.csv
+!**/sample*.csv
+!**/expenses.csv
+
